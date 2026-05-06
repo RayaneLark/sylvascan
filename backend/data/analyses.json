@@ -1,0 +1,192 @@
+[
+  {
+    "url": "https://www.google.com",
+    "analyzedAt": "2026-05-05T23:37:14.788Z",
+    "score": 96,
+    "grade": {
+      "letter": "A+",
+      "label": "Excellent",
+      "color": "#10b981"
+    },
+    "performance": {
+      "lighthouseScore": 90,
+      "bestPracticesScore": 92,
+      "metrics": {
+        "fcp": 257,
+        "lcp": 298,
+        "tbt": 258,
+        "cls": 0.004
+      }
+    },
+    "resources": {
+      "totalSize": 1694452,
+      "requests": 17,
+      "breakdown": {
+        "images": 3000,
+        "scripts": 1123062,
+        "stylesheets": 86776,
+        "other": 481614
+      }
+    },
+    "carbon": {
+      "perVisit": 0.377,
+      "perMonth": 3.77,
+      "perYear": 45.25,
+      "comparisons": {
+        "trees": "2.06",
+        "carKm": "377",
+        "phoneCharges": "5387"
+      }
+    },
+    "savings": {
+      "potential": {
+        "bytes": 573301,
+        "co2PerYear": 24.65
+      },
+      "breakdown": {
+        "images": 0,
+        "scripts": 573301,
+        "css": 0
+      }
+    },
+    "recommendations": [
+      {
+        "priority": "high",
+        "category": "JavaScript",
+        "title": "Eliminate Unused JavaScript",
+        "description": "559.86 KB of unused JavaScript detected.",
+        "impact": "Loading time improvement of 20-30%",
+        "actions": [
+          "Analyze and remove unused libraries",
+          "Use code splitting",
+          "Load scripts asynchronously",
+          "Implement tree-shaking"
+        ],
+        "potentialSavings": 573301
+      },
+      {
+        "priority": "low",
+        "category": "Hosting",
+        "title": "Switch to Green Hosting",
+        "description": "Reduce the carbon impact of your infrastructure.",
+        "impact": "50-70% reduction in hosting emissions",
+        "actions": [
+          "Choose a host powered by renewable energy",
+          "Check with The Green Web Foundation",
+          "Consider Netlify, Vercel, or PlanetHoster"
+        ],
+        "potentialSavings": 0
+      }
+    ],
+    "id": "1778024234789"
+  },
+  {
+    "url": "https://github.com/RayaneLark",
+    "analyzedAt": "2026-05-05T23:36:42.757Z",
+    "score": 76,
+    "grade": {
+      "letter": "B",
+      "label": "Good",
+      "color": "#84cc16"
+    },
+    "performance": {
+      "lighthouseScore": 70,
+      "bestPracticesScore": 92,
+      "metrics": {
+        "fcp": 734,
+        "lcp": 2212,
+        "tbt": 358,
+        "cls": 0.044
+      }
+    },
+    "resources": {
+      "totalSize": 1833232,
+      "requests": 118,
+      "breakdown": {
+        "images": 577078,
+        "scripts": 988566,
+        "stylesheets": 196589,
+        "other": 70999
+      }
+    },
+    "carbon": {
+      "perVisit": 0.408,
+      "perMonth": 4.08,
+      "perYear": 48.96,
+      "comparisons": {
+        "trees": "2.23",
+        "carKm": "408",
+        "phoneCharges": "5828"
+      }
+    },
+    "savings": {
+      "potential": {
+        "bytes": 322700,
+        "co2PerYear": 13.88
+      },
+      "breakdown": {
+        "images": 0,
+        "scripts": 243057,
+        "css": 79643
+      }
+    },
+    "recommendations": [
+      {
+        "priority": "high",
+        "category": "JavaScript",
+        "title": "Eliminate Unused JavaScript",
+        "description": "237.36 KB of unused JavaScript detected.",
+        "impact": "Loading time improvement of 20-30%",
+        "actions": [
+          "Analyze and remove unused libraries",
+          "Use code splitting",
+          "Load scripts asynchronously",
+          "Implement tree-shaking"
+        ],
+        "potentialSavings": 243057
+      },
+      {
+        "priority": "medium",
+        "category": "CSS",
+        "title": "Clean Unused CSS",
+        "description": "77.78 KB of unused CSS rules.",
+        "impact": "Reduction in initial rendering time",
+        "actions": [
+          "Use PurgeCSS or similar tools",
+          "Remove unnecessary CSS frameworks",
+          "Minify CSS files",
+          "Inline critical CSS"
+        ],
+        "potentialSavings": 79643
+      },
+      {
+        "priority": "medium",
+        "category": "Requests",
+        "title": "Reduce Number of Requests",
+        "description": "118 HTTP requests detected.",
+        "impact": "Significant improvement in loading time",
+        "actions": [
+          "Combine CSS and JS files",
+          "Use CSS sprites",
+          "Inline small resources",
+          "Limit third-party scripts"
+        ],
+        "potentialSavings": 0
+      },
+      {
+        "priority": "low",
+        "category": "Hosting",
+        "title": "Switch to Green Hosting",
+        "description": "Reduce the carbon impact of your infrastructure.",
+        "impact": "50-70% reduction in hosting emissions",
+        "actions": [
+          "Choose a host powered by renewable energy",
+          "Check with The Green Web Foundation",
+          "Consider Netlify, Vercel, or PlanetHoster"
+        ],
+        "potentialSavings": 0
+      }
+    ],
+    "id": "1778024202759"
+  }
+]
